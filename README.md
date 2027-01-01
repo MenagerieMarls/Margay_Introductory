@@ -19,7 +19,7 @@
     <td width="50%" align="center" valign="middle">
       <img width="145" height="145"  alt="31f7c8cd6adcfde3c0b08fec5b04311a" src="https://github.com/user-attachments/assets/369a3cde-ad9a-46d2-89a6-168f062a582e" />
     </td>
-    <td width="80%" valign="middle">
+    <td width="95%" valign="middle">
 
 ### [ Basics ! ]
 
