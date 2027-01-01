@@ -29,6 +29,12 @@
 
  ☆ Any Pronouns!
 
+ ☆ INFP!
+
+ ☆ Demiace + Open Relationship with Alex!
+ 
+ ☆ "Wife" Partner Terms!
+
  <br>
 <br>
     </td>
