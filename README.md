@@ -54,6 +54,14 @@
 
 <img width="99" height="56" alt="stamp(51)" src="https://github.com/user-attachments/assets/923c445d-cccb-44c3-bac8-73a566354c04" />
 
+
+<p align="center">⊹ ࣪ ˖ ✮ 𓂃 ִ ᩭᘏᗢ ་༘࿐ ✮ ࣪ ⊹</p>
+<p align="center">WELCOME!</p>
+
+
+<img width="731" height="761" alt="dd9222379972cd555832d6ab62fdba12" src="https://github.com/user-attachments/assets/39c57ca1-e681-472e-b9c9-f694386377bb" />
+
+
 <img width="735" height="209" alt="2d671bb0be58e5d01d0e5a445ab595f5" src="https://github.com/user-attachments/assets/022b6c52-248a-4136-907c-9537ecf8f1fb" />
 
 <!-- BYI SECTION 2 -->
