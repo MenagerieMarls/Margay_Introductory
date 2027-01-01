@@ -64,11 +64,13 @@
 
 ### Kins !
 
- ☆ Jason P. Todd
+ ☆ Jason P. Todd  
 
- ☆ Rise Leonardo Hamato
+ ☆ Jack Ryder
 
- ☆ 
+ ☆ ROTTMNT Leo
+
+ ☆ Soundwave
  
  <br>
 <br>
