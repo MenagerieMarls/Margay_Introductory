@@ -58,11 +58,12 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img width="145" height="148"  alt="31f7c8cd6adcfde3c0b08fec5b04311a" src="https://github.com/user-attachments/assets/369a3cde-ad9a-46d2-89a6-168f062a582e" />
-      <img width="640" height="358" alt="e921b81ee598d0c68f0e1229305867f4" src="https://github.com/user-attachments/assets/e82f05fc-ee66-4472-938f-fde4031b3bab" />
-
-    </td>
+      <img width="145" height="148"  alt="31f7c8cd6adcfde3c0b08fec5b04311a" src="https://github.com/user-attachments/assets/369a3cde-ad9a-46d2-89a6-168f062a582e" </td>
     <td width="95%" valign="middle">
+      <img width="145" height="148" alt="e921b81ee598d0c68f0e1229305867f4" src="https://github.com/user-attachments/assets/e82f05fc-ee66-4472-938f-fde4031b3bab" /> </td>
+    <td width="95%" valign="middle">
+
+    
 
 ### Kins !
 
