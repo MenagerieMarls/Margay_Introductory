@@ -43,3 +43,22 @@
 
 <br>
 <img width="735" height="209" alt="2d671bb0be58e5d01d0e5a445ab595f5" src="https://github.com/user-attachments/assets/022b6c52-248a-4136-907c-9537ecf8f1fb" />
+
+<!-- BYI SECTION 2 -->
+<table>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img width="145" height="148"  alt="31f7c8cd6adcfde3c0b08fec5b04311a" src="https://github.com/user-attachments/assets/369a3cde-ad9a-46d2-89a6-168f062a582e" />
+    </td>
+    <td width="95%" valign="middle">
+
+### test !
+
+ ☆ test
+ 
+ <br>
+<br>
+    </td>
+  </tr>
+</table>
+
