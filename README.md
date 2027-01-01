@@ -62,9 +62,13 @@
     </td>
     <td width="95%" valign="middle">
 
-### test !
+### Kins !
 
- ☆ test
+ ☆ Jason P. Todd
+
+ ☆ Rise Leonardo Hamato
+
+ ☆ 
  
  <br>
 <br>
