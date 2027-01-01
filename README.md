@@ -15,7 +15,6 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-  
 
 ### Basics !
 
@@ -30,7 +29,15 @@
  ☆ Demiace + Open Relationship with Alex!
  
  ☆ "Wife" Partner Terms!
+ 
+<td width="50%" align="center" valign="middle">
 
+  ### DNI ! 
+
+  ☆ Pedos & Incest & ProShips
+
+  ☆ Zoophiles & Darkships
+  
  <br>
 <br>
     </td>
