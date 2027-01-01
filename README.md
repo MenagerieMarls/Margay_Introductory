@@ -23,9 +23,11 @@
 
 ### Basics !
 
- ☆ Um test 
+ ☆ Margay or Marley J. Bennett!
  
- ☆ Another test
+ ☆ Any Nicknames!
+
+ ☆ Any Pronouns!
 
  <br>
 <br>
