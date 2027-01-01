@@ -34,9 +34,15 @@
 
   ### DNI ! 
 
-  ☆ Pedos & Incest & ProShips
+  ☆ Pedos & Incest
 
-  ☆ Zoophiles & Darkships
+  ☆ Zoophiles & Darkships 
+
+  ☆ Proships & Rapists
+
+  ☆ MAGA Crowd
+
+  ☆ People who REFUSE to consume canon media
   
  <br>
 <br>
