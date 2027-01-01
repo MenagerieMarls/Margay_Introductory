@@ -11,7 +11,7 @@
 <img width="731" height="761" alt="dd9222379972cd555832d6ab62fdba12" src="https://github.com/user-attachments/assets/39c57ca1-e681-472e-b9c9-f694386377bb" />
 <img width="640" height="212" alt="debb011c35b8e9ca375807d97bab1816" src="https://github.com/user-attachments/assets/2264f644-a4d3-4791-81fb-144b7eb8ef9e" />
 
-<p align="center"> ###[ READ ME ! ] </p>
+<p align="center"> >### [ READ ME ! ] </p>
 
 <!-- BYI SECTION 1 -->
 <table>
