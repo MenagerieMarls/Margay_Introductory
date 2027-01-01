@@ -1,7 +1,6 @@
 
-<img width="99" height="56" alt="stamp(51)" src="https://github.com/user-attachments/assets/923c445d-cccb-44c3-bac8-73a566354c04" />
-<img width="99" height="56" alt="stamp(51)" src="https://github.com/user-attachments/assets/923c445d-cccb-44c3-bac8-73a566354c04" />
-<img width="99" height="56" alt="stamp(51)" src="https://github.com/user-attachments/assets/923c445d-cccb-44c3-bac8-73a566354c04" />
+<img width="736" height="414" alt="05d3b707b5925e09b669b670e3500198" src="https://github.com/user-attachments/assets/ace29ca2-8b3d-4ed6-86d7-a80ee4018807" />
+
 
 
 <p align="center">⊹ ࣪ ˖ ✮ 𓂃 ִ ᩭᘏᗢ ་༘࿐ ✮ ࣪ ⊹</p>
